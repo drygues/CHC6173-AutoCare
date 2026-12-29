@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1450" viewBox="0 0 2200 1450">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="hollow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="diamond" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M 0 7 L 7 0 L 14 7 L 7 14 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .lane { fill: #FFFFFF; stroke: #B7C9DD; stroke-width: 2; }
+    .action { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .object { fill: #FFF2CC; stroke: #A65A00; stroke-width: 2; }
+    .decision { fill: #FFFFFF; stroke: #444444; stroke-width: 2; }
+    .component { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 3; }
+    .external { fill: #F2F2F2; stroke: #555555; stroke-width: 3; }
+    .classbody { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 2.5; }
+    .classhead { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .lifeline { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+  </style>
+</defs>
+<rect width="2200" height="1450" fill="#FFFFFF"/>
+<rect x="20" y="30" width="720" height="1395" fill="#FFFFFF" stroke="#B7C9DD" stroke-width="2"/>
+<path d="M 20 30 H 740 V 88 H 20 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="2"/><text x="360" y="69" font-size="26" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">Vehicle Owner</text>
+<rect x="720" y="30" width="720" height="1395" fill="#FAFCFF" stroke="#B7C9DD" stroke-width="2"/>
+<path d="M 720 30 H 1440 V 88 H 720 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="2"/><text x="1060" y="69" font-size="26" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">AutoCare-Owner</text>
+<rect x="1420" y="30" width="750" height="1395" fill="#FFFFFF" stroke="#B7C9DD" stroke-width="2"/>
+<path d="M 1420 30 H 2170 V 88 H 1420 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="2"/><text x="1800" y="69" font-size="26" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">AutoCare-ServiceDesk</text>
+<circle cx="360" cy="112" r="16" fill="#111111"/><path d="M 360 128 L 360 145" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="170" y="145" width="380" height="90" rx="18" class="action" stroke-width="2"/>
+<text x="360.0" y="183.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Enter vehicle, service type</text>
+<text x="360.0" y="209.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">and preferred date/time</text>
+<path d="M 360 235 L 360 285" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="180" y="285" width="360" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="360.0" y="327.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Submit appointment request</text>
+<rect x="190" y="880" width="340" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="360.0" y="922.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Select preferred slot</text>
+<rect x="150" y="1300" width="420" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="360.0" y="1342.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Receive appointment confirmation</text>
+<path d="M 360 1370 L 360 1380" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<circle cx="360" cy="1398" r="18" fill="none" stroke="#111111" stroke-width="2.5"/><circle cx="360" cy="1398" r="12" fill="#111111"/><rect x="900" y="360" width="320" height="50" rx="2" class="object" stroke-width="2"/>
+<text x="1060.0" y="391.0" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">AppointmentRequest</text>
+<rect x="840" y="435" width="440" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1060.0" y="477.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Validate request</text>
+<path d="M 1060 539.0 L 1120.0 575 L 1060 611.0 L 1000.0 575 Z" fill="#FFFFFF" stroke="#444444" stroke-width="2.2"/>
+<rect x="745" y="650" width="300" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="895.0" y="678.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Display validation</text>
+<text x="895.0" y="704.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">errors</text>
+<rect x="1090" y="650" width="290" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1235.0" y="678.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Call</text>
+<text x="1235.0" y="704.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">findAvailableSlots</text>
+<rect x="850" y="820" width="420" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1060.0" y="862.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Show available slots</text>
+<path d="M 1060 914.0 L 1120.0 950 L 1060 986.0 L 1000.0 950 Z" fill="#FFFFFF" stroke="#444444" stroke-width="2.2"/>
+<rect x="750" y="1090" width="320" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="910.0" y="1104.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Display no availability</text>
+<text x="910.0" y="1130.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">and prompt for a new</text>
+<text x="910.0" y="1156.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">date</text>
+<rect x="1130" y="1030" width="300" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1280.0" y="1072.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Call createAppointment</text>
+<rect x="820" y="1190" width="480" height="80" rx="18" class="action" stroke-width="2"/>
+<text x="1060.0" y="1237.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Display appointment confirmation</text>
+<rect x="1560" y="640" width="320" height="50" rx="2" class="object" stroke-width="2"/>
+<text x="1720.0" y="671.0" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">findAvailableSlots(...)</text>
+<rect x="1540" y="710" width="520" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1800.0" y="752.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Check schedule and capacity</text>
+<rect x="1560" y="820" width="320" height="50" rx="2" class="object" stroke-width="2"/>
+<text x="1720.0" y="851.0" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Slot[]</text>
+<rect x="1540" y="1080" width="520" height="70" rx="18" class="action" stroke-width="2"/>
+<text x="1800.0" y="1122.0" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Create appointment and save (BOOKED)</text>
+<path d="M 1800 1174.0 L 1860.0 1210 L 1800 1246.0 L 1740.0 1210 Z" fill="#FFFFFF" stroke="#444444" stroke-width="2.2"/>
+<rect x="1650" y="1280" width="300" height="50" rx="2" class="object" stroke-width="2"/>
+<text x="1800.0" y="1311.0" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Appointment</text>
+<path d="M 540 320 L 800 320 L 800 385 L 900 385" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1060 410 L 1060 435" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1060 505 L 1060 539" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1000 575 L 900 575 L 900 650" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="955" y="555" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[invalid]</text>
+<path d="M 1120 575 L 1230 575 L 1230 650" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1175" y="555" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[valid]</text>
+<path d="M 745 685 L 710 685 L 710 175 L 550 175" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1380 685 L 1500 685 L 1500 665 L 1560 665" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1800 690 L 1800 710" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1800 780 L 1800 820" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1560 845 L 1500 845 L 1500 855 L 1270 855" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1060 890 L 1060 914" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1000 950 L 740 950 L 740 915 L 530 915" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="870" y="930" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[slots available]</text>
+<path d="M 360 950 L 360 1020 L 1250 1020 L 1250 1030" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="760" y="1000" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">SelectedSlot</text>
+<path d="M 1060 986 L 1060 1050 L 910 1050 L 910 1090" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="990" y="1040" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[no slots]</text>
+<path d="M 1070 1125 L 1390 1125 L 1390 100 L 600 100 L 600 175 L 550 175" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1430 1065 L 1500 1065 L 1500 1115 L 1540 1115" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1488" y="1050" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">createAppointment</text>
+<path d="M 1800 1150 L 1800 1174" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 1800 1246 L 1800 1280" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1850" y="1265" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[BOOKED]</text>
+<path d="M 1740 1210 L 1200 1210 L 1200 1180 L 1090 1180 L 1090 1125 L 1070 1125" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1390" y="1195" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">[rejected]</text>
+<path d="M 1650 1305 L 1460 1305 L 1460 1230 L 1300 1230" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 820 1230 L 700 1230 L 700 1335 L 570 1335" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M 360 1370 L 360 1380" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+</svg>

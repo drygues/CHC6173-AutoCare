@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="hollow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="diamond" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M 0 7 L 7 0 L 14 7 L 7 14 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .lane { fill: #FFFFFF; stroke: #B7C9DD; stroke-width: 2; }
+    .action { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .object { fill: #FFF2CC; stroke: #A65A00; stroke-width: 2; }
+    .decision { fill: #FFFFFF; stroke: #444444; stroke-width: 2; }
+    .component { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 3; }
+    .external { fill: #F2F2F2; stroke: #555555; stroke-width: 3; }
+    .classbody { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 2.5; }
+    .classhead { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .lifeline { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+  </style>
+</defs>
+<rect width="1500" height="1120" fill="#FFFFFF"/>
+<rect x="250" y="45" width="930" height="1030" rx="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="3"/>
+<text x="715" y="90" font-size="30" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">AutoCare-Owner</text>
+<ellipse cx="520" cy="165" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="172" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Register Account</text>
+<ellipse cx="520" cy="285" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="292" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Log In</text>
+<ellipse cx="520" cy="405" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="412" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Log Out</text>
+<ellipse cx="520" cy="530" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="537" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Manage Vehicle Profile</text>
+<ellipse cx="520" cy="680" rx="175.0" ry="45.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="687" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Book Service Appointment</text>
+<ellipse cx="520" cy="830" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="837" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Track Service Status</text>
+<ellipse cx="520" cy="965" rx="175.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="520" y="972" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Make Payment</text>
+<ellipse cx="945" cy="610" rx="155.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="945" y="617" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Check Availability</text>
+<ellipse cx="945" cy="740" rx="155.0" ry="42.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="945" y="747" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Create Appointment</text>
+<ellipse cx="945" cy="965" rx="155.0" ry="45.0" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="945" y="972" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Process Online Payment</text>
+<circle cx="125" cy="440" r="15" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><line x1="125" y1="455" x2="125" y2="510" stroke="#111111" stroke-width="3"/>
+<line x1="87" y1="473" x2="163" y2="473" stroke="#111111" stroke-width="3"/>
+<line x1="125" y1="510" x2="93" y2="560" stroke="#111111" stroke-width="3"/>
+<line x1="125" y1="510" x2="157" y2="560" stroke="#111111" stroke-width="3"/>
+<text x="125" y="600" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111"></text>
+<text x="125" y="405" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Vehicle Owner</text>
+<circle cx="1350" cy="580" r="15" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><line x1="1350" y1="595" x2="1350" y2="650" stroke="#111111" stroke-width="3"/>
+<line x1="1312" y1="613" x2="1388" y2="613" stroke="#111111" stroke-width="3"/>
+<line x1="1350" y1="650" x2="1318" y2="700" stroke="#111111" stroke-width="3"/>
+<line x1="1350" y1="650" x2="1382" y2="700" stroke="#111111" stroke-width="3"/>
+<text x="1350" y="740" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Service</text>
+<text x="1350" y="768" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Advisor</text>
+<circle cx="1350" cy="895" r="15" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><line x1="1350" y1="910" x2="1350" y2="965" stroke="#111111" stroke-width="3"/>
+<line x1="1312" y1="928" x2="1388" y2="928" stroke="#111111" stroke-width="3"/>
+<line x1="1350" y1="965" x2="1318" y2="1015" stroke="#111111" stroke-width="3"/>
+<line x1="1350" y1="965" x2="1382" y2="1015" stroke="#111111" stroke-width="3"/>
+<text x="1350" y="1055" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Payment</text>
+<text x="1350" y="1083" font-size="23" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Gateway</text>
+<line x1="171" y1="585" x2="345.0" y2="165" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="285" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="405" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="530" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="680" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="830" stroke="#444444" stroke-width="1.8"/>
+<line x1="171" y1="585" x2="345.0" y2="965" stroke="#444444" stroke-width="1.8"/>
+<line x1="1302" y1="650" x2="1100" y2="610" stroke="#444444" stroke-width="1.8"/>
+<line x1="1302" y1="650" x2="1100" y2="740" stroke="#444444" stroke-width="1.8"/>
+<line x1="1302" y1="965" x2="1100" y2="965" stroke="#444444" stroke-width="1.8"/>
+<path d="M 695 680 L 755 680 L 755 615 L 788 615" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#open)" stroke-dasharray="9 8"/>
+<text x="722" y="613" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">«include»</text>
+<path d="M 695 700 L 755 700 L 755 740 L 788 740" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#open)" stroke-dasharray="9 8"/>
+<text x="722" y="728" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">«include»</text>
+<path d="M 695 965 L 788 965" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#open)" stroke-dasharray="9 8"/>
+<text x="742" y="944" font-size="18" text-anchor="middle" font-weight="normal" font-style="normal" fill="#333333">«include»</text>
+</svg>

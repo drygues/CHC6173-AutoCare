@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2720" height="1778" viewBox="0 0 2720 1778">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="hollow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="diamond" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M 0 7 L 7 0 L 14 7 L 7 14 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .lane { fill: #FFFFFF; stroke: #B7C9DD; stroke-width: 2; }
+    .action { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .object { fill: #FFF2CC; stroke: #A65A00; stroke-width: 2; }
+    .decision { fill: #FFFFFF; stroke: #444444; stroke-width: 2; }
+    .component { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 3; }
+    .external { fill: #F2F2F2; stroke: #555555; stroke-width: 3; }
+    .classbody { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 2.5; }
+    .classhead { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .lifeline { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+  </style>
+</defs>
+<rect width="2720" height="1778" fill="#FFFFFF"/>
+<text x="35" y="42" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#1F4E79">AutoCare-Owner client dependencies</text>
+<text x="2685" y="42" font-size="17" text-anchor="end" font-weight="normal" font-style="normal" fill="#555555">Blue = AutoCare-Owner; grey = other subsystems</text>
+<rect x="35" y="101.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="123.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="150.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="75.0" width="1450" height="134" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 75.0 H 2081 Q 2085 75.0 2085 79.0 V 129.0 H 635 V 79.0 Q 635 75.0 639 75.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="95.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="120.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Authentication</text>
+<text x="653" y="165.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">login(email: String, password: String): Session</text>
+<text x="653" y="193.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">logout(accessToken: String): Void</text>
+<rect x="2205" y="101.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="123.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="150.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">IdentityService</text>
+<path d="M 515 142.0 L 631 142.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="128.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 142.0 L 2089 142.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="128.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="331.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="353.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="380.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="235.0" width="1450" height="274" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 235.0 H 2081 Q 2085 235.0 2085 239.0 V 289.0 H 635 V 239.0 Q 635 235.0 639 235.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="255.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="280.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Booking</text>
+<text x="653" y="325.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">findAvailableSlots(serviceTypeId: String, fromDateTime: DateTime, toDateTime: DateTime): Slot[]</text>
+<text x="653" y="353.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">createAppointment(ownerId: String, vehicleId: String, serviceTypeId: String, slotId: String, idempotencyKey: String):</text>
+<text x="653" y="381.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">Appointment</text>
+<text x="653" y="409.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">change(appointmentId: String, slotId: String): Appointment</text>
+<text x="653" y="437.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">cancel(appointmentId: String): Status</text>
+<text x="653" y="465.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">checkIn(appointmentId: String): WorkOrderId</text>
+<text x="653" y="493.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">finish(appointmentId: String): Status</text>
+<rect x="2205" y="331.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="353.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="380.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">BookingService (ServiceDesk)</text>
+<path d="M 515 372.0 L 631 372.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="358.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 372.0 L 2089 372.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="358.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="561.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="583.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="610.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="535.0" width="1450" height="134" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 535.0 H 2081 Q 2085 535.0 2085 539.0 V 589.0 H 635 V 539.0 Q 635 535.0 639 535.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="555.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="580.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">InvoiceQuery</text>
+<text x="653" y="625.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">listInvoices(ownerId: String, vehicleId: String?, status: String?): InvoiceSummary[]</text>
+<text x="653" y="653.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getInvoice(ownerId: String, invoiceId: String): Invoice</text>
+<rect x="2205" y="561.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="583.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="610.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">BillingService (ServiceDesk)</text>
+<path d="M 515 602.0 L 631 602.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="588.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 602.0 L 2089 602.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="588.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="707.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="729.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="756.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="695.0" width="1450" height="106" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 695.0 H 2081 Q 2085 695.0 2085 699.0 V 749.0 H 635 V 699.0 Q 635 695.0 639 695.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="715.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="740.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Payment</text>
+<text x="653" y="785.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">payInvoice(ownerId: String, invoiceId: String, amount: Decimal, currency: String, paymentToken: String): PaymentResult</text>
+<rect x="2205" y="707.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="729.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="756.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">PaymentService (shared)</text>
+<path d="M 515 748.0 L 631 748.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="734.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 748.0 L 2089 748.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="734.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="853.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="875.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="902.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="827.0" width="1450" height="134" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 827.0 H 2081 Q 2085 827.0 2085 831.0 V 881.0 H 635 V 831.0 Q 635 827.0 639 827.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="847.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="872.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">RepairStatus</text>
+<text x="653" y="917.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getRepairStatus(workOrderId: String, authToken: String): RepairStatus</text>
+<text x="653" y="945.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getRepairStatusByVehicle(vehicleId: String, authToken: String): RepairStatus[]</text>
+<rect x="2205" y="853.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="875.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="902.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">WorkOrderService (Workshop)</text>
+<path d="M 515 894.0 L 631 894.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="880.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 894.0 L 2089 894.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="880.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="1013.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="1035.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="1062.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="987.0" width="1450" height="134" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 987.0 H 2081 Q 2085 987.0 2085 991.0 V 1041.0 H 635 V 991.0 Q 635 987.0 639 987.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="1007.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="1032.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">OwnerNotifications</text>
+<text x="653" y="1077.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">listOwnerNotifications(ownerId: String, since: DateTime?, unreadOnly: Boolean?): Notification[]</text>
+<text x="653" y="1105.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">markNotificationRead(notificationId: String): Status</text>
+<rect x="2205" y="1013.0" width="480" height="82" rx="4" fill="#F2F2F2" stroke="#555555" stroke-width="2.5"/>
+<text x="2219" y="1035.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="1062.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">NotificationService (ServiceDesk)</text>
+<path d="M 515 1054.0 L 631 1054.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="1040.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 1054.0 L 2089 1054.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="1040.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="1173.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="1195.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="1222.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="1147.0" width="1450" height="134" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 1147.0 H 2081 Q 2085 1147.0 2085 1151.0 V 1201.0 H 635 V 1151.0 Q 635 1147.0 639 1147.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="1167.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="1192.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">OwnerProfile</text>
+<text x="653" y="1237.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getOwnerProfile(ownerId: String, authToken: String): OwnerProfileView</text>
+<text x="653" y="1265.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">updateOwnerProfile(ownerId: String, profile: OwnerProfileUpdate, authToken: String): OwnerProfileView</text>
+<rect x="2205" y="1173.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="2219" y="1195.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="1222.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">OwnerProfileService</text>
+<path d="M 515 1214.0 L 631 1214.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="1200.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 1214.0 L 2089 1214.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="1200.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="1375.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="1397.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="1424.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner Client</text>
+<rect x="635" y="1307.0" width="1450" height="218" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 1307.0 H 2081 Q 2085 1307.0 2085 1311.0 V 1361.0 H 635 V 1311.0 Q 635 1307.0 639 1307.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="1327.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="1352.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">VehicleProfile</text>
+<text x="653" y="1397.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getVehicle(vehicleId: String, authToken: String): VehicleSummary</text>
+<text x="653" y="1425.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">addVehicle(ownerId: String, vehicle: VehicleDetails, authToken: String): VehicleSummary</text>
+<text x="653" y="1453.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">updateVehicle(vehicleId: String, vehicle: VehicleDetails, authToken: String): VehicleSummary</text>
+<text x="653" y="1481.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">listVehiclesByOwner(ownerId: String, authToken: String): VehicleSummary[]</text>
+<text x="653" y="1509.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">archiveVehicle(vehicleId: String, authToken: String): VehicleSummary</text>
+<rect x="2205" y="1375.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="2219" y="1397.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«service»</text>
+<text x="2445.0" y="1424.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">VehicleProfileService</text>
+<path d="M 515 1416.0 L 631 1416.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="1402.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 1416.0 L 2089 1416.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="1402.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<rect x="35" y="1563.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="49" y="1585.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="275.0" y="1612.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">Owner client modules</text>
+<rect x="635" y="1551.0" width="1450" height="106" rx="4" fill="#FFFFFF" stroke="#1F4E79" stroke-width="2.5"/>
+<path d="M 639 1551.0 H 2081 Q 2085 1551.0 2085 1555.0 V 1605.0 H 635 V 1555.0 Q 635 1551.0 639 1551.0 z" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/><text x="1360.0" y="1571.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333333">«interface»</text>
+<text x="1360.0" y="1596.0" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">CurrentSession</text>
+<text x="653" y="1641.0" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">getSession(): Session</text>
+<rect x="2205" y="1563.0" width="480" height="82" rx="4" fill="#EAF2FB" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="2219" y="1585.0" font-size="15" text-anchor="start" font-weight="normal" font-style="italic" fill="#333333">«client»</text>
+<text x="2445.0" y="1612.0" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">OwnerAccountClient</text>
+<path d="M 515 1604.0 L 631 1604.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="10 7"/>
+<text x="573.0" y="1590.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«use»</text>
+<path d="M 2205 1604.0 L 2089 1604.0" fill="none" stroke="#111111" stroke-width="2.2" marker-end="url(#hollow)" stroke-dasharray="10 7"/>
+<text x="2147.0" y="1590.0" font-size="16" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«provided»</text>
+<text x="35" y="1718" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#333333">«use»  required interface (dashed arrow)</text>
+<text x="595" y="1718" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#333333">«provided»  provided interface (dashed line with hollow triangle)</text>
+<text x="35" y="1746" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#555555">UML dependence-relation notation; repeated component names denote the same component.</text>
+</svg>

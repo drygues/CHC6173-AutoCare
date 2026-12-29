@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="1750" viewBox="0 0 2800 1750">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="hollow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <marker id="diamond" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M 0 7 L 7 0 L 14 7 L 7 14 z" fill="#FFFFFF" stroke="#111111" stroke-width="2"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .lane { fill: #FFFFFF; stroke: #B7C9DD; stroke-width: 2; }
+    .action { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .object { fill: #FFF2CC; stroke: #A65A00; stroke-width: 2; }
+    .decision { fill: #FFFFFF; stroke: #444444; stroke-width: 2; }
+    .component { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 3; }
+    .external { fill: #F2F2F2; stroke: #555555; stroke-width: 3; }
+    .classbody { fill: #FFFFFF; stroke: #1F4E79; stroke-width: 2.5; }
+    .classhead { fill: #EAF2FB; stroke: #1F4E79; stroke-width: 2.5; }
+    .lifeline { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+  </style>
+</defs>
+<rect width="2800" height="1750" fill="#FFFFFF"/>
+<circle cx="150" cy="35" r="15" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><line x1="150" y1="50" x2="150" y2="105" stroke="#111111" stroke-width="3"/>
+<line x1="112" y1="68" x2="188" y2="68" stroke="#111111" stroke-width="3"/>
+<line x1="150" y1="105" x2="118" y2="155" stroke="#111111" stroke-width="3"/>
+<line x1="150" y1="105" x2="182" y2="155" stroke="#111111" stroke-width="3"/>
+<text x="150" y="195" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Vehicle Owner</text>
+<line x1="150" y1="205" x2="150" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="335.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="460" y="82" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:VehicleProfileController</text>
+<line x1="460" y1="115" x2="460" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="645.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="770" y="82" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:TokenGuard</text>
+<line x1="770" y1="115" x2="770" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="955.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="1080" y="82" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:VehicleProfileService</text>
+<line x1="1080" y1="115" x2="1080" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="1265.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="1390" y="82" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:VehicleRepository</text>
+<line x1="1390" y1="115" x2="1390" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="1575.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="1700" y="58" font-size="15" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«interface»</text>
+<text x="1700" y="88" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:OwnerData</text>
+<line x1="1700" y1="115" x2="1700" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="1885.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="2010" y="58" font-size="15" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«interface»</text>
+<text x="2010" y="88" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:ActiveAppointments</text>
+<line x1="2010" y1="115" x2="2010" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="2195.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="2320" y="58" font-size="15" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«interface»</text>
+<text x="2320" y="88" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:UnpaidInvoices</text>
+<line x1="2320" y1="115" x2="2320" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="2505.0" y="35" width="250" height="80" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="2.2"/>
+<text x="2630" y="58" font-size="15" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111111">«interface»</text>
+<text x="2630" y="88" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#111111">:OpenWorkOrders</text>
+<line x1="2630" y1="115" x2="2630" y2="1730" stroke="#555555" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="150" y1="230" x2="460" y2="230" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="305.0" y="221" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">archiveVehicle(V-1001, authToken)</text>
+<line x1="460" y1="295" x2="770" y2="295" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="615.0" y="286" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">getSession(authToken)</text>
+<line x1="770" y1="355" x2="460" y2="355" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="615.0" y="346" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">session: OwnerSession</text>
+<line x1="460" y1="415" x2="1080" y2="415" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="770.0" y="406" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">archiveVehicle(O-1001, V-1001)</text>
+<line x1="1080" y1="480" x2="1390" y2="480" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1235.0" y="471" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">findById(V-1001)</text>
+<line x1="1390" y1="540" x2="1700" y2="540" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1545.0" y="531" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">read(&quot;Vehicles&quot;, V-1001)</text>
+<line x1="1700" y1="600" x2="1390" y2="600" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1545.0" y="591" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Row</text>
+<line x1="1390" y1="660" x2="1080" y2="660" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1235.0" y="651" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Optional&lt;Vehicle&gt;</text>
+<rect x="1010" y="720" width="1720" height="410" fill="none" stroke="#333333" stroke-width="2"/>
+<rect x="1012" y="722" width="491.2" height="30" fill="#FFFFFF" stroke="none"/>
+<text x="1022" y="743" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">loop [for each commitment source while none blocks]</text>
+<line x1="1080" y1="780" x2="2010" y2="780" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1545.0" y="771" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">listActiveAppointmentsByVehicle(V-1001)</text>
+<line x1="2010" y1="835" x2="1080" y2="835" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1545.0" y="826" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">ActiveAppointmentSummary[]</text>
+<line x1="1080" y1="900" x2="2320" y2="900" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1700.0" y="891" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">listUnpaidInvoicesByVehicle(V-1001)</text>
+<line x1="2320" y1="955" x2="1080" y2="955" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1700.0" y="946" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">InvoiceSummary[]</text>
+<line x1="1080" y1="1020" x2="2630" y2="1020" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1855.0" y="1011" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">checkOpenWorkOrders(V-1001, serviceToken)</text>
+<line x1="2630" y1="1080" x2="1080" y2="1080" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1855.0" y="1071" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">OpenWorkOrdersResult</text>
+<rect x="100" y="1190" width="2660" height="520" fill="none" stroke="#333333" stroke-width="2"/>
+<rect x="102" y="1192" width="288.79999999999995" height="30" fill="#FFFFFF" stroke="none"/>
+<text x="112" y="1213" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#111111">alt [no blocking commitments]</text>
+<line x1="1080" y1="1245" x2="1390" y2="1245" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1235.0" y="1236" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">save(vehicle)</text>
+<line x1="1390" y1="1300" x2="1700" y2="1300" stroke="#111111" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1545.0" y="1291" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">save(&quot;Vehicles&quot;, row)</text>
+<line x1="1700" y1="1355" x2="1390" y2="1355" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1545.0" y="1346" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Status</text>
+<line x1="1390" y1="1410" x2="1080" y2="1410" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="1235.0" y="1401" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Vehicle</text>
+<line x1="1080" y1="1465" x2="460" y2="1465" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="770.0" y="1456" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">VehicleSummary</text>
+<line x1="460" y1="1515" x2="150" y2="1515" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="305.0" y="1506" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">VehicleSummary</text>
+<line x1="100" y1="1540" x2="2760" y2="1540" stroke="#555555" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="112" y="1568" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#111111">[blocking commitment found]</text>
+<line x1="1080" y1="1610" x2="460" y2="1610" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="770.0" y="1601" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Conflict (commitments exist)</text>
+<line x1="460" y1="1665" x2="150" y2="1665" stroke="#111111" stroke-width="2.2" marker-end="url(#open)" stroke-dasharray="9 7"/>
+<text x="305.0" y="1656" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#111111">Conflict</text>
+</svg>
